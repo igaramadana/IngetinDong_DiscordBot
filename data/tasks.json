@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "matakuliah": "PMB",
+    "judul": "JS7",
+    "deskripsi": "OCR-Sederhana",
+    "deadline": "2025-10-19T16:59:00.000Z",
+    "channelId": "1428421148932309084",
+    "userId": "440872921276219394",
+    "selesai": false,
+    "reminded24h": false,
+    "reminded1h": false
+  },
+  {
+    "id": 3,
+    "matakuliah": "testing",
+    "judul": "testing judul",
+    "deskripsi": "testinggggg",
+    "deadline": "2025-10-16T18:00:00.000Z",
+    "channelId": "1428421148932309084",
+    "userId": "460262971168522250",
+    "selesai": false,
+    "reminded24h": false,
+    "reminded1h": true
+  },
+  {
+    "id": 4,
+    "matakuliah": "test",
+    "judul": "tes",
+    "deskripsi": "keoakogkeogk",
+    "deadline": "2025-10-16T18:07:00.000Z",
+    "channelId": "1428421148932309084",
+    "userId": "460262971168522250",
+    "selesai": false,
+    "reminded24h": false,
+    "reminded1h": true
+  },
+  {
+    "id": 5,
+    "matakuliah": "testing",
+    "judul": "testing",
+    "deskripsi": "testing",
+    "deadline": "2025-10-16T18:16:00.000Z",
+    "channelId": "1428429820286730363",
+    "userId": "460262971168522250",
+    "selesai": false,
+    "reminded24h": false,
+    "reminded1h": true
+  },
+  {
+    "id": 6,
+    "matakuliah": "testing",
+    "judul": "testing",
+    "deskripsi": "testing",
+    "deadline": "2025-10-16T18:17:00.000Z",
+    "channelId": "1428429783435444387",
+    "userId": "460262971168522250",
+    "selesai": false,
+    "reminded24h": false,
+    "reminded1h": true
+  }
+]
